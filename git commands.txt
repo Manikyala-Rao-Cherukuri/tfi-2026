@@ -1,0 +1,24 @@
+1. Initialize the git
+git init
+
+2. In order to get the status of the folder and its files
+git status
+
+3. To add a file to the git staging
+git add .
+git add peddi.html 
+
+4. To commit the message or file in the git staging
+git commit -m "add Peddi file version1"
+
+5. To know the changes you made to the git after first comit
+git diff peddi.html
+
+6. To view the logs
+git log
+
+7. changes in one line
+git log --oneline 
+
+8. To see the difference in changes
+git diff
