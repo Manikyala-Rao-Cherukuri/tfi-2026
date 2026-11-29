@@ -22,3 +22,16 @@ git log --oneline
 
 8. To see the difference in changes
 git diff
+
+9. .gitignore file is used to mention any file, which git doesn't want to track
+
+10. connecting from local laptop to GitHub authorization login
+gh auth login
+
+11. To connect, GitHub with git from your laptop git use the following command from GitHub readme and run it in your local machine
+git remote add origin https://github.com/Manikyala-Rao-Cherukuri/tfi-2026.git
+
+12. To push local folders to git master
+git push -u origin master
+
+-u --> Means "set upstream".
